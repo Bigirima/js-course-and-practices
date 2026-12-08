@@ -1,0 +1,83 @@
+
+// exercises/ variables and data type
+
+const name= "sam";
+age = 30;
+district= "gasabo";
+console.log(name);
+console.log(age);
+console.log(district);
+console.log(typeof(name));
+console.log(typeof(age));
+
+let sam="----------------"
+console.log(`my name is ${sam} and i am ${sam} old`);
+
+// exercise6
+let priceOfBread= 500;
+let numberOfBread= 4;
+console.log(`4 breads cost ${priceOfBread*numberOfBread} RWF`);
+// exercise 7
+let a= "tea"
+let b="coffee"
+let temp=a;
+a=b;
+b=temp;
+
+console.log(a);
+console.log(b);
+
+// exercise 8 (type coercion)
+const input="2000"
+const output= 500;
+console.log(Number(input) + output);
+// exercise 9
+
+// project 1
+let sender = "Aline";
+let receiver = "Eric";
+let amount = 10000;
+let fee = 100;
+
+let total = amount + fee;
+
+let receipt = `
+----- RECEIPT -----
+From: ${sender}
+To: ${receiver}
+Amount: ${amount} RWF
+Fee: ${fee} RWF
+Total: ${total} RWF
+-------------------
+`;
+
+console.log(receipt);
+
+// project 2
+const name = "Samuel";
+let role = "Web Developer";
+const favouriteLanguage = "JavaScript";
+let yearsOfExperience = 1;
+let isAvailable = true;
+
+let profile = `
+---------- MY PROFILE ----------
+Name: ${name}
+Role: ${role}
+Favourite Language: ${favouriteLanguage}
+Years of Experience: ${yearsOfExperience}
+Available: ${isAvailable}
+--------------------------------
+`;
+
+console.log(profile);
+
+// Print the data type of every variable
+console.log("Data types:");
+
+console.log(typeof name);
+console.log(typeof role);
+console.log(typeof favouriteLanguage);
+console.log(typeof yearsOfExperience);
+console.log(typeof isAvailable);
+
