@@ -1,6 +1,6 @@
 // deposite function
 
-function deposite(balance,amount){
+function deposite(balance,amount){33333
   let newBalance= balance + amount;
   if(amount<=0){
     console.log("you entered 0 RWF, add valid amount");
