@@ -125,4 +125,5 @@ console.log(heading.nextElementSibling);
 //previuosElementSiblings
 const paragraphy= docuyment.querrySelector("p")
 console.log(paragraphy.previousElementSibling);
+console.log(heading);
 
